@@ -2,9 +2,9 @@
 
 set -euo pipefail
 
-cp mywebaccesscontrolserver.service /usr/lib/systemd/system/
+cp mybucketserver.service /usr/lib/systemd/system/
 
 systemctl daemon-reload
 
-systemctl enable mywebaccesscontrolserver
+systemctl enable mybucketserver
 
