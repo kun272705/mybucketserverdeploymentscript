@@ -1,0 +1,10 @@
+#!/bin/bash
+
+set -euo pipefail
+
+cp mywebaccesscontrolserver.service /usr/lib/systemd/system/
+
+systemctl daemon-reload
+
+systemctl enable mywebaccesscontrolserver
+

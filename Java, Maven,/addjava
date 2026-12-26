@@ -1,0 +1,12 @@
+#!/bin/bash
+
+set -euo pipefail
+
+curl -O https://download.java.net/java/GA/jdk27.0.1.1/c3a705caf5044be8aa0b09e62be69b20/4/GPL/openjdk-27.0.1.1_linux-x64_bin.tar.gz
+
+tar -xf openjdk-27.0.1.1_linux-x64_bin.tar.gz
+
+mv jdk-27.0.1.1/ /opt/
+
+cp java.sh /etc/profile.d/
+
